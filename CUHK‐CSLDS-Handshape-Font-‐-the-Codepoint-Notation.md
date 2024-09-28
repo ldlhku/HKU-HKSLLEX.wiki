@@ -46,18 +46,42 @@ The codepoint is a shorthand for emblematic verb signs where the handshape imita
 
 ### The symmetry codepoint (2)
 
-Symmetric signs are signs where the left and right hands are exact mirror images of each other in all phonological aspects, including handshape and movement.
+Symmetric signs are signs where the left and right hands are exact mirror images of each other in all phonological aspects, including handshape and movement. The codepoint notation provides the symmetry codepoint (2) to identify symmetric signs. The nondominant hand is marked with a "2" to indicate symmetry.
 
-In the context of the database, the Codepoint Notation is read together with the ARTO notation. When both data is available, symmetric signs are denoted with two hands having the same handshape codepoint, and having only the dominant hand coded for ARTO. For example:
+```text
+130;2
+```
+
+(handshape codepoints for CROWN, symmetric)
+
+In the context of the database, the Codepoint Notation is read together with the ARTO notation. Before the introduction of the symmetry codepoint, symmetric signs were denoted with two hands having the same handshape codepoint, and having only the dominant hand coded for ARTO. For example:
 
 ```text
 44;44
 R
 ```
 
+(handshape codepoints and ARTO coding for CITY, symmetric)
+
+However, this method of notation proved to be deficient, as there is no way to tell if the sign is truly symmetric, or just so happens to have both hands in the same handshape and both needed for the iconic strategy. For example:
+
+```text
+54;54
+R
+```
+
+(handshape codepoints and ARTO coding for WAR, asymmetric)
+
+Therefore, the symmetry codepoint was introduced to indicate symmetry. This data is especially helpful in the absence of other phonological data.
+
+```text
+44;2
+R
+```
+
 (handshape codepoints and ARTO coding for CITY)
 
-If the sign is asymmetric, the corresponding ARTO notation codes for both hands, even if both hands share the same ARTO category.
+The deficiency is not found in asymmetric signs, where the corresponding ARTO notation codes for both hands separately, even if both hands share the same ARTO category.
 
 ```text
 84;84
@@ -66,13 +90,6 @@ Rr
 
 (handshape codepoints and ARTO coding for SURGERY)
 
-The codepoint notation provides the symmetry codepoint (2) to identify symmetric signs. In this scenario, the nondominant hand is marked with a "2" to indicate symmetry.
-
-```text
-130;2
-```
-
-(handshape codepoints for CROWN)
 
 * Note: this is a late addition to the notation. Some entries in the database is to be retroactively coded with the symmetry codepoint.*
 
