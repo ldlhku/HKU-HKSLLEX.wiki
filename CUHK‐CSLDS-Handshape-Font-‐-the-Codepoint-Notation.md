@@ -66,13 +66,15 @@ Rr
 
 (handshape codepoints and ARTO coding for SURGERY)
 
-In the absence of available ARTO iconic strategy data, the codepoint notation provides the symmetry codepoint (2) to identify symmetric signs. In this scenario, the nondominant hand is marked with a "2" to indicate symmetry.
+The codepoint notation provides the symmetry codepoint (2) to identify symmetric signs. In this scenario, the nondominant hand is marked with a "2" to indicate symmetry.
 
 ```text
 130;2
 ```
 
 (handshape codepoints for CROWN)
+
+* Note: this is a late addition to the notation. Some entries in the database is to be retroactively coded with the symmetry codepoint.*
 
 ## Transitions to other handshapes across morphemes
 
